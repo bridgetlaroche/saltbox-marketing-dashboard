@@ -1,7 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T19:26:48.428Z",
+  "lastUpdated": "2027-01-01T19:22:22.551Z",
   "months": [
-    "2025-12",
     "2026-01",
     "2026-02",
     "2026-03",
@@ -12,7 +11,8 @@
     "2026-08",
     "2026-09",
     "2026-10",
-    "2026-11"
+    "2026-11",
+    "2026-12"
   ],
   "locations": [
     "ATL-UWS",
@@ -28,140 +28,6 @@
     "SEA-SODO"
   ],
   "data": {
-    "2025-12": {
-      "ATL-UWS": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 1547.87,
-        "avgMemberDuration": 15.7,
-        "ltv": 24301.57,
-        "mktgSpendToRev": 0.04,
-        "corpMktgToRev": 0.08,
-        "allInSpendToRev": 0.09,
-        "costPerLead": 129.86
-      },
-      "ATL-WSP": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 1796.5,
-        "avgMemberDuration": 10.9,
-        "ltv": 19581.88,
-        "mktgSpendToRev": 0.04,
-        "corpMktgToRev": 0.08,
-        "allInSpendToRev": 0.09,
-        "costPerLead": 334.32
-      },
-      "DAL-CAR": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2447.08,
-        "avgMemberDuration": 11.3,
-        "ltv": 27651.99,
-        "mktgSpendToRev": 0.04,
-        "corpMktgToRev": 0.08,
-        "allInSpendToRev": 0.1,
-        "costPerLead": 312.78
-      },
-      "DAL-FB": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 1642.6,
-        "avgMemberDuration": 15.5,
-        "ltv": 25460.31,
-        "mktgSpendToRev": 0.05,
-        "corpMktgToRev": 0.1,
-        "allInSpendToRev": 0.11,
-        "costPerLead": 263.88
-      },
-      "DC-ALX": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2343.76,
-        "avgMemberDuration": 11.4,
-        "ltv": 26718.9,
-        "mktgSpendToRev": 0.04,
-        "corpMktgToRev": 0.08,
-        "allInSpendToRev": 0.09,
-        "costPerLead": 164.62
-      },
-      "DEN-PH": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2160.38,
-        "avgMemberDuration": 16.3,
-        "ltv": 35214.23,
-        "mktgSpendToRev": 0.02,
-        "corpMktgToRev": 0.04,
-        "allInSpendToRev": 0.05,
-        "costPerLead": 170.83
-      },
-      "LA-DUA": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2172.48,
-        "avgMemberDuration": 11.8,
-        "ltv": 25635.31,
-        "mktgSpendToRev": 0.06,
-        "corpMktgToRev": 0.11,
-        "allInSpendToRev": 0.13,
-        "costPerLead": 343.6
-      },
-      "LA-TOR": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2047.14,
-        "avgMemberDuration": 13.5,
-        "ltv": 27636.38,
-        "mktgSpendToRev": 0.05,
-        "corpMktgToRev": 0.1,
-        "allInSpendToRev": 0.11,
-        "costPerLead": 146.49
-      },
-      "MIA-DR": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2921.24,
-        "avgMemberDuration": 11.6,
-        "ltv": 33886.38,
-        "mktgSpendToRev": 0.03,
-        "corpMktgToRev": 0.05,
-        "allInSpendToRev": 0.06,
-        "costPerLead": 86.73
-      },
-      "PHX-ST": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2405.88,
-        "avgMemberDuration": 10.7,
-        "ltv": 25742.93,
-        "mktgSpendToRev": 0.05,
-        "corpMktgToRev": 0.1,
-        "allInSpendToRev": 0.11,
-        "costPerLead": 309.09
-      },
-      "SEA-SODO": {
-        "cac": null,
-        "corpCac": null,
-        "allInCac": null,
-        "avgRevPerMember": 2176.33,
-        "avgMemberDuration": 15,
-        "ltv": 32644.91,
-        "mktgSpendToRev": 0.02,
-        "corpMktgToRev": 0.04,
-        "allInSpendToRev": 0.05,
-        "costPerLead": 205.54
-      }
-    },
     "2026-01": {
       "ATL-UWS": {
         "cac": 2012.89,
@@ -298,18 +164,6 @@
     }
   },
   "totals": {
-    "2025-12": {
-      "cac": 0,
-      "corpCac": 0,
-      "allInCac": 0,
-      "avgRevPerMember": 2119.77,
-      "avgMemberDuration": 13.1,
-      "ltv": 27769,
-      "mktgSpendToRev": 0.04,
-      "corpMktgToRev": 0.08,
-      "allInSpendToRev": 0.09,
-      "costPerLead": 228.69
-    },
     "2026-01": {
       "cac": 1590.33,
       "corpCac": 3103.65,
